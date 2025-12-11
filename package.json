@@ -1,0 +1,37 @@
+{
+  "name": "react-ecg-drawer",
+  "version": "0.1.0",
+  "description": "A responsive multi-row ECG waveform renderer for React (SVG-based, medical-style paper grid).",
+  "license": "MIT",
+
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+
+  "files": [
+    "dist"
+  ],
+
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format esm --dts --watch"
+  },
+
+  "keywords": [
+    "ecg",
+    "react",
+    "cardiology"
+  ],
+
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "tsup": "^8.5.1"
+  }
+}
